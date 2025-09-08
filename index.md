@@ -13,7 +13,9 @@
 
 
 
-
+``` javascript
+var myVar = "Hello, world!";
+```
 
 
 
@@ -23,4 +25,5 @@
 
 
 I created a header of size h2
+
 
